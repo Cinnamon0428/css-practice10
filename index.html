@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>匯率轉換小工具</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>匯率轉換小工具</h1>
+
+        <!-- 金額輸入 -->
+        <div class="input-group">
+            <label>輸入金額</label>
+            <input type="number" id="amount" placeholder="請輸入金額">
+        </div>
+
+        <!-- 貨幣選擇 -->
+        <div class="currency-group">
+
+            <div>
+                <label>來源貨幣</label>
+                <select id="fromCurrency">
+                    <option value="USD">USD 美元</option>
+                    <option value="TWD">TWD 台幣</option>
+                    <option value="JPY">JPY 日圓</option>
+                    <option value="EUR">EUR 歐元</option>
+                    <option value="KRW">KRW 韓元</option>
+                </select>
+            </div>
+
+            <button id="swapBtn">⇄</button>
+
+            <div>
+                <label>目標貨幣</label>
+                <select id="toCurrency">
+                    <option value="TWD">TWD 台幣</option>
+                    <option value="USD">USD 美元</option>
+                    <option value="JPY">JPY 日圓</option>
+                    <option value="EUR">EUR 歐元</option>
+                    <option value="KRW">KRW 韓元</option>
+                </select>
+            </div>
+
+        </div>
+
+        <!-- 按鈕 -->
+        <button id="convertBtn">開始轉換</button>
+
+        <!-- 結果 -->
+        <div id="result">
+            請輸入資料後開始轉換
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
